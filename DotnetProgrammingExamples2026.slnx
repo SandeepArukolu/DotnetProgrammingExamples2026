@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="AbstractClassAndInterface/AbstractClassAndInterface.csproj" Id="565f3dc8-5e40-4a98-b6b5-c1c0a424a162" />
   <Project Path="DotnetProgrammingExamples2026/DotnetProgrammingExamples2026.csproj" />
+  <Project Path="PolymorphisamExample/PolymorphisamExample.csproj" Id="61b963eb-1f23-4e4b-9288-725c44932d5d" />
+  <Project Path="Q3/Q3Q4Q6.csproj" Id="0217941e-4c1a-4a00-86f6-18854d9a0a80" />
   <Project Path="ValueTypeAndReferenceTypeEx/ValueTypeAndReferenceTypeEx.csproj" />
 </Solution>

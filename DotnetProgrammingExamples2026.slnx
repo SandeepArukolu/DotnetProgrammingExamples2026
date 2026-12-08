@@ -1,7 +1,9 @@
 <Solution>
   <Project Path="AbstractClassAndInterface/AbstractClassAndInterface.csproj" Id="565f3dc8-5e40-4a98-b6b5-c1c0a424a162" />
   <Project Path="DotnetProgrammingExamples2026/DotnetProgrammingExamples2026.csproj" />
+  <Project Path="InitOnlySetters/InitOnlySetters.csproj" Id="e90e15d9-6e31-4d41-8819-c792129b918c" />
   <Project Path="PolymorphisamExample/PolymorphisamExample.csproj" Id="61b963eb-1f23-4e4b-9288-725c44932d5d" />
+  <Project Path="PrimaryConstrctor/PrimaryConstrctor.csproj" Id="da165e43-edb6-40ef-9163-e32d887ffd19" />
   <Project Path="Q3/Q3Q4Q6.csproj" Id="0217941e-4c1a-4a00-86f6-18854d9a0a80" />
   <Project Path="ValueTypeAndReferenceTypeEx/ValueTypeAndReferenceTypeEx.csproj" />
 </Solution>

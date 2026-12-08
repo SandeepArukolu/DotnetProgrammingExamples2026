@@ -106,16 +106,43 @@ class ClassMain
             }
         }
 
-        static void Main(string[] args)
-        {
-            MadhapurBranch madhapurBranch = new ();
-            KondapurBranch kondapurBranch = new KondapurBranch();
+        //static void Main(string[] args)
+        //{
+        //    MadhapurBranch madhapurBranch = new ();
+        //    KondapurBranch kondapurBranch = new KondapurBranch();
 
-          Console.WriteLine($"DepartMentName {madhapurBranch.DepartmentName()} && Organization Name {madhapurBranch.Organization()} && Employee Count is {madhapurBranch.EmpolyeesCount()} && Annual income is {madhapurBranch.AnnualIncome()}");
-          Console.WriteLine($"DepartMentName {kondapurBranch.DepartmentName()} && Organization Name {kondapurBranch.Organization()} && Employee Count is {kondapurBranch.EmpolyeesCount()}");
+        //  Console.WriteLine($"DepartMentName {madhapurBranch.DepartmentName()} && Organization Name {madhapurBranch.Organization()} && Employee Count is {madhapurBranch.EmpolyeesCount()} && Annual income is {madhapurBranch.AnnualIncome()}");
+        //  Console.WriteLine($"DepartMentName {kondapurBranch.DepartmentName()} && Organization Name {kondapurBranch.Organization()} && Employee Count is {kondapurBranch.EmpolyeesCount()}");
 
-        }
+        //}
+    }
+#endregion
+
+#region Base class reference child class object
+interface AddName
+{
+    public string Name { get; set; }
+
+    string AddName()
+    {
+        return "Sandeep";
     }
 
-    #endregion
+}
 
+class NameClass : AddName
+{
+    public string Name { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
+
+   public string AddName()
+    {
+        return "Ramesh";
+    }
+
+    static void Main(string[] args)
+    {
+        AddName name = new NameClass();
+       string cnnc = name.AddName();
+    }
+}
+#endregion
